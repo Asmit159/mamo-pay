@@ -31,3 +31,7 @@ build/
 
 ### VS Code ###
 .vscode/
+
+mamo-pay/
+.idea/
+target/
