@@ -16,7 +16,7 @@ import java.util.regex.Pattern;
 @Service
 public class AccountService {
     private final AccountRepository accountRepo;
-    private static final Pattern pattern = Pattern.compile("^[a-zA-Z0-9._-]+@[a-zA-Z0-9]+$");
+    private static final Pattern pattern = Pattern.compile("^[a-zA-Z0-9][a-zA-Z0-9._-]{1,48}[a-zA-Z0-9]@[a-zA-Z]{2,15}$");
 
     AccountService(AccountRepository accountRepo){
         this.accountRepo = accountRepo;
