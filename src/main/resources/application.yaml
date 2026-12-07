@@ -1,3 +1,6 @@
 spring:
   application:
     name: mamo-pay-core
+  jackson:
+    deserialization:
+      fail-on-unknown-properties: true
